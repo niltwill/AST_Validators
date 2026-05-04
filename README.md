@@ -1,6 +1,6 @@
 # What's AST all about?
 
-The AST (Abstract Syntax Tree) analyizes the code's inner structure and deeper logic, and not only if the "syntax" is right, but it checks the code's hierarchial structure, correctness.
+The AST (Abstract Syntax Tree) analyzes the code's inner structure and deeper logic, and not only if the "syntax" is right, but it checks the code's hierarchial structure, correctness.
 
 If you're coding and have the option for it, always do an AST-level check, if it's available in your programming language (or write your own for what you want it to audit, if it's not available or there's no existing tool/script for it)... You'll save a lot of time and avoid going down the wrong path or falling into the wrong, lazy habits (often resulting in 'sloppy' code).
 
